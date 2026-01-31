@@ -1,0 +1,5 @@
+.idea/
+.venv/
+
+test_file.py
+.env
